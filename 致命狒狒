@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://cathub.fr/load/d8f942c1fdb09d73a45594ebe2a1e7b5"))()
+loadstring(game:HttpGet("https://flowauth.net/v1/loaders/77a9e2f8c90f17fcd63638831a734fd7.lua"))()
